@@ -8,7 +8,7 @@ h1 {
   padding-top: 30px;
 }
 .serch-form {
-  display: flex;
+  display : flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
